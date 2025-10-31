@@ -3,7 +3,9 @@ config = configparser.ConfigParser()
 config.read('config.ini')
 
 # use your KEY.
-OpenAI_key = config.get('API_Key', 'OpenAI_key')
+# OpenAI_key = config.get('API_Key', 'OpenAI_key')
+BASE_URL = config.get("API_Key", "BASE_URL")
+API_KEY = config.get("API_Key", "API_KEY")
 # print("OpenAI_key:", OpenAI_key)
 
 

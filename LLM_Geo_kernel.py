@@ -18,10 +18,11 @@ config = configparser.ConfigParser()
 config.read('config.ini')
 
 # use your KEY.
-OpenAI_key = config.get('API_Key', 'OpenAI_key')
-client = OpenAI(api_key=OpenAI_key)
-
-  
+# OpenAI_key = config.get('API_Key', 'OpenAI_key')
+# client = OpenAI(api_key=OpenAI_key)
+BASE_URL = config.get("API_Key", "BASE_URL")
+API_KEY = config.get("API_Key", "API_KEY")
+client = OpenAI(api_key=API_KEY, base_url=BASE_URL)
 
 class Solution():
     """
